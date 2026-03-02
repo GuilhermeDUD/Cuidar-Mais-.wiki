@@ -1,0 +1,1 @@
+Desenvolver um sistema que auxilie no gerenciamento, organização e compartilhamento de consultas e exames médicos de idosos, permitindo que familiares autorizados acompanhem as informações de forma segura, centralizada e acessível.
